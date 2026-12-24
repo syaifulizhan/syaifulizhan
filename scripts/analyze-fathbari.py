@@ -1,6 +1,6 @@
 # Analisis struktur Fath al-Bari (turath 1673): title span كتاب/باب + penanda hadis.
 # Tujuan: sahkan boleh ekstrak كتاب→باب→huraian utk syarah inline (amanah, bukan teka).
-import sqlite3, re, sys
+import sqlite3, re
 
 con = sqlite3.connect("data/corpus.db")
 rows = con.execute("SELECT idx, text FROM turath_page WHERE book_id=1673 ORDER BY idx").fetchall()

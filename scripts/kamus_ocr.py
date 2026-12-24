@@ -4,7 +4,7 @@ Render + OCR per halaman (tiada PNG bertimbun — jimat cakera). Resumable.
 Output: data/kamus/ocr/page-NNNN.txt
   python3 scripts/kamus_ocr.py [mula] [tamat]   (indeks 0-based; lalai 38..608 = bahagian glosari)
 """
-import os, sys, io
+import os, sys
 import fitz
 import easyocr
 
