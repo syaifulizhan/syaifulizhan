@@ -13,9 +13,9 @@ workers_dev = true  # kekalkan URL .workers.dev hidup
 [assets]
 directory = ".open-next/assets"
 binding = "ASSETS"
-# Laluan ini dijalankan Worker DAHULU; selebihnya (cth /kitab/<id>/<n>/) dihidang terus dari aset statik
-# tanpa mengira Worker. POST (server action) ke laluan beraset tidak digunakan: cadangan guna /api/suggest.
-run_worker_first = ["/api/*", "/admin/*", "/x/*", "/_next/data/*"]
+# Aset statik (cth /kitab/<id>/<n>/) dihidang terus tanpa mengira Worker; laluan tanpa aset (/api, /admin, /x) jatuh ke Worker.
+# JANGAN set run_worker_first: OpenNext >=1.21 mewajibkan html_handling="none" bersamanya, dan itu menghantar semua
+# halaman statik ke Worker/Turso. JANGAN letak aset di bawah /admin: ia akan melangkau middleware.
 
 # NOTA: custom domain syaifulizhan.my SUDAH attached ke worker ini di Cloudflare
 # (kekal di akaun CF, bebas dari deploy). SENGAJA tak letak di sini supaya deploy
