@@ -135,8 +135,8 @@ jobs:
           fi
 
           date -u +"%Y-%m-%dT%H:%M:%SZ" > .github/keepalive-stamp
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name  "Syaiful Izhan"
+          git config user.email "286102471+syaifulizhan@users.noreply.github.com"
           git add .github/keepalive-stamp
           # [skip ci] — lapisan kedua; push guna GITHUB_TOKEN pun dah tak
           # trigger workflow lain (deploy.yml), ini cuma jaring keselamatan.
